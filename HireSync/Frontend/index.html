@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>HireSync - Job Buddy</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>👨‍💻 HireSync - Your Job Interview Buddy</h1>
+
+  <form id="uploadForm">
+    <label for="resume">Upload Resume:</label><br />
+    <input type="file" id="resume" name="resume" accept=".txt,.pdf,.doc,.docx" required /><br /><br />
+
+    <label for="jobdesc">Upload Job Description:</label><br />
+    <input type="file" id="jobdesc" name="jobdesc" accept=".txt,.pdf,.doc,.docx" required /><br /><br />
+
+    <button type="submit">📊 Compare & Analyze</button>
+    <button type="button" id="generateBtn">🤖 Generate Interview Questions</button>
+  </form>
+
+  <div id="result"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

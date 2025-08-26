@@ -1,0 +1,25 @@
+Job Title: AI/ML Engineer – Entry Level
+Company: InnoAI Solutions
+Location: Remote / Bangalore
+Job Type: Full-time, Entry-Level
+
+Job Responsibilities:
+- Develop and train machine learning models for real-time computer vision applications (e.g., object detection, gesture control).
+- Collaborate with backend teams to integrate ML models into web or mobile apps.
+- Work with OpenCV, YOLO, and TensorFlow/Keras to build and optimize models.
+- Participate in full-stack feature development using React.js and Flask.
+- Build data pipelines for preprocessing and visualization using Python, Pandas, and Matplotlib.
+- Deploy ML solutions to cloud platforms like Google Cloud or AWS.
+
+Skills Required:
+- Proficiency in Python and basic understanding of Java or C.
+- Experience with ML/DL frameworks (TensorFlow, Keras, Scikit-learn).
+- Good understanding of OpenCV and media-based input processing.
+- Familiarity with front-end technologies (HTML, CSS, JavaScript, React).
+- Version control using Git and GitHub.
+- Strong communication and self-learning abilities.
+
+Preferred Qualifications:
+- Bachelor’s in CSE, AI&ML, or related field (final-year students can apply).
+- Certification in Deep Learning or Cloud (Google/NVIDIA preferred).
+- Hands-on experience with computer vision projects.
